@@ -11,7 +11,7 @@
   
 - Working on contributions to the Linux Kernel, QEMU and maybe another Projects
 
-- Learning C and Rust Languages
+- Learning C and HolyC (Just kidding, only C)
 
 - Looking to collaborate on Open Source
 
