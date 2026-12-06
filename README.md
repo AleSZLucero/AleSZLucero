@@ -9,7 +9,7 @@
 
 - https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com **(<- Here)**
   
-- Working on contributions to the Linux Kernel, QEMU and maybe another Projects
+- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel, [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) and maybe another Projects
 
 - Learning C and HolyC (Just kidding, only C)
 
