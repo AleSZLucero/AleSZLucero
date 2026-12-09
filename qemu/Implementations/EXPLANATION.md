@@ -2,12 +2,12 @@ Hi, cool person who is reading this!
 
 I will try to explain why I created... This, and well,
 when I enter for my first time in the qemu proyect,
-I noticed that the hw/sensor/ subsystem it's a bittly
+I noticed that the hw/sensor/ subsystem it's a bit
 desolated, and after some experiencies and seeing
 the linux/drivers/iio subsystem amount of unsupported
-files for emulation, I thinked that implement them, 
+files for emulation, I thought that implement them, 
 ensuring their reliable operation  would be a very good idea
-to ease and improve the development of both proyects
+to ease and improve the development of both projects
 subsystems, but in any case, I will always trying to
 provide support to another drivers and things,
 and thats all, I will try to give my best on this :).
