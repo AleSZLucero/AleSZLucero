@@ -3,13 +3,13 @@
 **AleSZLucero/AleSZLucero** is my special repository to explain all my contributions to Open-Source projects.
 
 ---
-**Im currently...** 
+**I'm currently...** 
 
 - Looking for help with recommendations, especially in: **(See under this XD)**
 
 - https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com **(<- Here)**
   
-- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel, [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) and maybe another Projects
+- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel, [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) and maybe other Projects
 
 - Learning C and HolyC (Just kidding, only C)
 
