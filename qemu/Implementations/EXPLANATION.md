@@ -2,7 +2,7 @@ Hi, cool person who is reading this!
 
 I will try to explain why I created... This, and well,
 when I enter for my first time in the qemu proyect,
-I noticed that the hw/sensor/ subsystem it's a bit
+I noticed that the hw/sensor/ subsystem is a bit
 desolated, and after some experiencies and seeing
 the linux/drivers/iio subsystem amount of unsupported
 files for emulation, I thought that implement them, 
