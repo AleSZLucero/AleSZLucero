@@ -2,19 +2,18 @@
 
 **AleSZLucero/AleSZLucero** is my special repository to explain all my contributions to Open-Source projects.
 
+![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00599C)
+[![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux)
+[![QEMU](https://img.shields.io/badge/QEMU-000000?style=for-the-badge&logo=qemu&logoColor=FF6600)](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu)
+
 ---
 **I'm currently...** 
-
-- Looking for help with recommendations, especially in: **(See under this XD)**
-
-- https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com **(<- Here)**
   
-- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel, [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) and maybe other Projects
+- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com))
 
 - Learning C and HolyC (Just kidding, only C)
 
-- Looking to collaborate on Open Source
-
+- Looking to collaborate on other Open Source projects 
 
 ---
 **To reach me...**
@@ -28,3 +27,11 @@
 
 - I love Coffee :)
 - And Ristar!
+
+
+ ![HolyC](https://img.shields.io/badge/HolyC-000000?style=for-the-badge&logo=c&logoColor=FFD700)
+
+
+
+
+
