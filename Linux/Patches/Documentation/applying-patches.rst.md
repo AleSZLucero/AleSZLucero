@@ -151,6 +151,7 @@ absence of simply deleting the document, at least add a warning to it."
 It seems that there is no that great necessity for revisions, from my
 perspective of reading experience. Thanks.
 
+---
 a bit later...
 
 > From: Oscar Alejandro Sánchez Lucero <aleszlucero@gmail.com>
