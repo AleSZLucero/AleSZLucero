@@ -11,7 +11,7 @@
   
 - Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com))
 
-- Learning C and HolyC (Just kidding, only C)
+- Learning more C and HolyC (Just kidding, only C)
 
 - Looking to collaborate on other Open Source projects 
 
