@@ -1,39 +1,13 @@
-This was the pilot patch.
+This was the pilot patch, I was exploring the QEMU documentation and just found https://www.qemu.org/docs/master/devel/reset.html, 
+I took the risk and just... Send this:
 
 v1: https://lore.kernel.org/all/20261112-pci-bridge-resettable-v1-1-ed36c7b26fbe@gmail.com/
-
-
-From: "Oscar Alejandro Sánchez Lucero" <aleszlucero@gmail.com>
-To: qemu-devel@nongnu.org
-Cc: "Oscar Alejandro Sánchez Lucero" <aleszlucero@gmail.com>,
-	"Michael S. Tsirkin" <mst@redhat.com>,
-	"Marcel Apfelbaum" <marcel.apfelbaum@gmail.com>
-Subject: [PATCH] hw/pci-bridge: Convert pci-bridge to Resettable interface
-Date: Thu, 12 Nov 2026 06:14:55 -0600	[thread overview]
-Message-ID: <20261112-pci-bridge-resettable-v1-1-ed36c7b26fbe@gmail.com> (raw)
 
 ---
 Replace the deprecated device_class_set_legacy_reset() in pci_bridge_dev.c
 with the three-phase ResettableClass interface, chaining the hold phase
 to the parent class.
-
 ---
-Signed-off-by: Oscar Alejandro Sánchez Lucero <aleszlucero@gmail.com>
-
----
-To: qemu-devel@nongnu.org
-To: Michael S. Tsirkin <mst@redhat.com>
-Cc: Marcel Apfelbaum <marcel.apfelbaum@gmail.com>
-
- hw/pci-bridge/pci_bridge_dev.c | 25 ++++++++++++++++++++-----
- 1 file changed, 20 insertions(+), 5 deletions(-)
-
-diff --git a/hw/pci-bridge/pci_bridge_dev.c b/hw/pci-bridge/pci_bridge_dev.c
-index bc53bcb..4e08852 100644
---- a/hw/pci-bridge/pci_bridge_dev.c
-+++ b/hw/pci-bridge/pci_bridge_dev.c
-@@ -31,11 +31,18 @@
-
 ```diff
  #include "system/memory.h"
  #include "hw/pci/pci_bus.h"
@@ -111,7 +85,9 @@ Best regards,
 Oscar Alejandro Sánchez Lucero <aleszlucero@gmail.com>
 
 ---
-And Peter Maydell reply:
+Well, I didn't understand at the beginning how the Resettable Interface works, for that, I really appreciate the feedback:
+
+Peter Maydell reply:
 
 TYPE_PCI_BRIDGE (and its parent TYPE_PCI_DEVICE) don't implement
 a reset method. Usually we don't bother setting up the infrastructure
@@ -121,42 +97,20 @@ actually is a parent class reset to chain to.
 thanks
 -- PMM
 
----
+
+----
 v2: https://lore.kernel.org/all/20261112-pci-bridge-resettable-v2-1-a555b78a2262@gmail.com/T/#u
-
-
-From: Oscar Alejandro Sánchez Lucero @ 2026-11-12 22:54 UTC (permalink / raw)
-  To: qemu-devel
-  Cc: Oscar Alejandro Sánchez Lucero, Michael S. Tsirkin,
-	Marcel Apfelbaum, Peter Maydell
 
 ---
 Replace the deprecated device_class_set_legacy_reset() with the
 ResettableClass hold phase.
-
 ---
-Signed-off-by: Oscar Alejandro Sánchez Lucero <aleszlucero@gmail.com>
 
----
-To: qemu-devel@nongnu.org
-To: Michael S. Tsirkin <mst@redhat.com>
-Cc: Marcel Apfelbaum <marcel.apfelbaum@gmail.com>
-Cc: Peter Maydell <peter.maydell@linaro.org>
-
----
 Changes in v2:
 - Set rc->phases.hold directly without parent_phases chaining.
 - Link to v1: https://lore.kernel.org/qemu-devel/20261112-pci-bridge-resettable-v1-1-ed36c7b26fbe@gmail.com
+
 ---
- hw/pci-bridge/pci_bridge_dev.c | 10 ++++++----
- 1 file changed, 6 insertions(+), 4 deletions(-)
-
-diff --git a/hw/pci-bridge/pci_bridge_dev.c b/hw/pci-bridge/pci_bridge_dev.c
-index bc53bcb..783a545 100644
---- a/hw/pci-bridge/pci_bridge_dev.c
-+++ b/hw/pci-bridge/pci_bridge_dev.c
-@@ -31,6 +31,7 @@
-
 ```diff
  #include "system/memory.h"
  #include "hw/pci/pci_bus.h"
