@@ -1,4 +1,4 @@
-## Hi there :) (Contributions are probably below or above all this text -_-)
+## Hi there :) (Contributions are probably below or above all this text, in my repository or hyperlinks)
 
 **AleSZLucero/AleSZLucero** is my special repository to explain all my contributions to Open-Source projects.
 
@@ -11,7 +11,7 @@
   
 - Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com))
 
-- Learning more C and HolyC (Just kidding, only C)
+- Learning more C
 
 - Looking to collaborate on other Open Source projects 
 
