@@ -9,7 +9,7 @@
 ---
 **I'm currently...** 
   
-- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com))
+- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com)) / Own projects like [SanBot](https://github.com/AleSZLucero/SanBot)
 
 - Learning more C and C++
 
