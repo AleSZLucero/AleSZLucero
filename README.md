@@ -2,9 +2,9 @@
 
 **AleSZLucero/AleSZLucero** is my special repository to explain all my contributions to Open-Source projects.
 
+[![QEMU](https://img.shields.io/badge/QEMU-000000?style=for-the-badge&logo=qemu&logoColor=FF6600)](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu)
 [![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00599C)](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com)
 [![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux)
-[![QEMU](https://img.shields.io/badge/QEMU-000000?style=for-the-badge&logo=qemu&logoColor=FF6600)](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu)
 
 ---
 **I'm currently...** 
