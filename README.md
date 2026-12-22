@@ -24,7 +24,7 @@
 - **Discord:** [@aleszlucero](https://discord.com/users/1501125629624713257)
 
 ---
-...
+... And most important -_-
 
 - I love Coffee :)
 - And Ristar!
