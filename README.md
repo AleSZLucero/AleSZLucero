@@ -1,4 +1,4 @@
-## Hi there :) (Contributions are probably below or above all this text, in my repository or hyperlinks)
+## Hi there :) (Contributions are in the hyperlinks)
 
 **AleSZLucero/AleSZLucero** is my special repository to explain all my contributions to Open-Source projects.
 
@@ -10,7 +10,7 @@
 ---
 **I'm currently...** 
   
-- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads on [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com)) / Own projects like [SanBot](https://github.com/AleSZLucero/SanBot)
+- Working on contributions to the [Linux](https://github.com/AleSZLucero/AleSZLucero/tree/main/Linux) Kernel and [QEMU](https://github.com/AleSZLucero/AleSZLucero/tree/main/qemu) (full mailing list threads and all contributions at [lore.kernel.org](https://lore.kernel.org/all/?q=f:aleszlucero@gmail.com)) / Own projects like [SanBot](https://github.com/AleSZLucero/SanBot)
 
 - Learning more C and C++
 
